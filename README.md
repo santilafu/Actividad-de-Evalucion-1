@@ -27,3 +27,33 @@ Mientras un proceso calcula operaciones pesadas, otro puede gestionar la interfa
 | **Distribuida** | Ejecución en distintos equipos conectados en red. | Escalabilidad. Reparto de carga. | Dependencia de red. Mayor complejidad técnica. |
 
 ---
+## 🛠 3. Prueba en CMD
+Ejecución del programa desde la consola de Windows:
+![img.png](img.png)
+
+## 📚 4. Ejecutar el codigo comprobando en el administrador de tareas
+Visualización del proceso en el Administrador de tareas:
+![img_1.png](img_1.png)
+
+## 📂 5. Preguntas
+
+**¿Qué estás haciendo con la sentencia Thread.sleep(10000)?**
+
+Con esa sentencia estoy pausando la ejecución del programa durante 10 000 milisegundos (10 segundos).
+El hilo actual se “duerme” ese tiempo, lo que significa que el programa no continúa ejecutando instrucciones hasta que pasa ese intervalo.
+Sirve para simular retardos o dar tiempo a otros procesos o hilos a ejecutarse.
+
+---
+**¿Qué representa la clase Thread?**
+
+La clase Thread representa un hilo de ejecución, es decir, una unidad independiente de trabajo dentro de un proceso.
+Permite crear y controlar tareas que se ejecutan de forma concurrente, como pausar, iniciar o detener la ejecución de un bloque de código sin afectar al resto del programa.
+---
+**¿Qué relación existe entre los hilos y los procesos?**
+
+Un proceso es un programa en ejecución que tiene su propio espacio de memoria y recursos del sistema.
+Los hilos son “subprocesos” dentro de un proceso: comparten la misma memoria y recursos, pero pueden ejecutarse de manera simultánea.
+En resumen, un proceso puede contener varios hilos que trabajan en paralelo dentro del mismo programa.
+
+**👨‍💻 Autor:** Santiago Lafuente Hernández  
+**📆 Fecha:** 21/10/2025
