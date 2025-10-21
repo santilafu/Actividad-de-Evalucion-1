@@ -44,11 +44,14 @@ El hilo actual se “duerme” ese tiempo, lo que significa que el programa no c
 Sirve para simular retardos o dar tiempo a otros procesos o hilos a ejecutarse.
 
 ---
+
 **¿Qué representa la clase Thread?**
 
 La clase Thread representa un hilo de ejecución, es decir, una unidad independiente de trabajo dentro de un proceso.
 Permite crear y controlar tareas que se ejecutan de forma concurrente, como pausar, iniciar o detener la ejecución de un bloque de código sin afectar al resto del programa.
+
 ---
+
 **¿Qué relación existe entre los hilos y los procesos?**
 
 Un proceso es un programa en ejecución que tiene su propio espacio de memoria y recursos del sistema.
